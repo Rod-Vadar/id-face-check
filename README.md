@@ -11,6 +11,12 @@ A Python desktop prototype exploring how face similarity could assist a person m
 - A numerical similarity score for the operator to review
 - Reset, camera error feedback and rejection of frames with zero or multiple detected faces
 
+## Related browser implementation
+
+[Face Check Web](https://github.com/Rod-Vadar/face-check-web) extends the same prototype concept to the browser using JavaScript, ONNX Runtime Web and WebAssembly. [Try the browser demo](https://face-check-demo.husheddepot34.chatgpt.site).
+
+The desktop and browser projects illustrate two approaches to local computer-vision inference; neither is a validated identity or access-control product.
+
 ## Requirements
 
 - Python 3.14, with Tkinter (tested on Windows)
